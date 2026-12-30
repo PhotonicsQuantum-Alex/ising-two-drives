@@ -1,7 +1,5 @@
 # Coherent Gibbs states with two Ising drives
 
-**Yu-Zhuo Li, Chen Tian, and Ke-Mi Xu** · Beijing Institute of Technology
-
 Research code for *Graph-independent preparation of high-temperature coherent Gibbs states with two Ising drives*.
 
 This project implements the two-drive protocol, generates the simulation data, and renders the five main figures and five supplemental figures. The full calculation runs on a CPU. The repository includes the reference data and finished figures so that each stage can also run independently.
